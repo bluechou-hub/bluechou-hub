@@ -34,7 +34,7 @@ turning workforce data into clear, actionable dashboards.
 
 | Project 專案 | Description 說明 |
 |---|---|
-| 🗳️ [Engagement Survey Dashboard](https://github.com/bluechou-hub/2025EngagementSurvey) | HR 員工敬業度問卷分析儀表板 · React + Recharts |
+
 
 ---
 
